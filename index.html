@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minha To-Do List</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+    <h1>Minhas tarefas</h1>
+  <p class="sub">Anote o que precisa fazer.</p>
+
+  <div class="form">
+    <input id="novaTarefa" type="text" placeholder="Nova tarefa" maxlength="120" autocomplete="off">
+    <button class="btn-add" id="btnAdd">Adicionar</button>
+  </div>
+
+  <div class="bar">
+    <span id="contador">0 tarefas</span>
+    <div class="filters" id="filtros">
+      <button data-f="todas" class="on">Todas</button>
+      <button data-f="pendentes">Abertas</button>
+      <button data-f="feitas">Feitas</button>
+    </div>
+  </div>
+
+  <ul id="lista"></ul>
+  <footer>Salvo no seu navegador</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
